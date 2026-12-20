@@ -1,0 +1,124 @@
+{
+	"WBUI2":
+	{
+		"settings":
+		{
+			"openbutton": 0,
+			"hideicon": false,
+			"hideiconafter": 300,
+			"iconurl": "https://imgur.com/DCW04qW.png",
+			"disableicontext": true,
+			"iconposition": 0,
+			"icontextcolor": 0,
+			"openonstart": false,
+			"openonstartonlynewplayers": true,
+			"updateinterval": 12
+		},
+		"tabs": [
+			{
+				"layout": 1,
+				"buttontext": "Bem Vindo",
+				"imageurl": "https://imgur.com/g0H7EDw.png",
+				"content": [
+					{
+						"title": "",
+						"text": ""
+					}
+				]
+			},
+			{
+				"layout": 1,
+				"buttontext": "Informações",
+				"imageurl": "https://imgur.com/3tvmf9K.png",
+				"content": [
+					{
+						"title": "",
+						"text": ""
+					}
+				]
+			},
+			{
+				"layout": 1,
+				"buttontext": "Online",
+				"imageurl": "https://imgur.com/QasRYZ6.png",
+				"content": [
+					{
+						"title": "<TextStyle.Orange> </>",
+						"text": "{playerlist}"
+					}
+				]
+			},
+			{
+				"layout": 1,
+				"buttontext": "Criopod",
+				"imageurl": "https://imgur.com/gWz2f4e.png",
+				"content": [
+					{
+						"title": "",
+						"text": ""
+					}
+				]
+			},
+			{
+				"layout": 1,
+				"buttontext": "Solo Farm",
+				"imageurl": "https://imgur.com/PHdck9G.png",
+				"content": [
+					{
+						"title": "",
+						"text": ""
+					}
+				]
+			},
+			{
+				"layout": 1,
+				"buttontext": "Chat",
+				"imageurl": "https://imgur.com/jcWc2uJ.png",
+				"content": [
+					{
+						"title": "<TextStyle.Orange> </>",
+						"text": ""
+					}
+				]
+			},
+			{
+				"layout": 1,
+				"buttontext": "Saida do ARK",
+				"imageurl": "https://imgur.com/j9VAs09.png",
+				"content": [
+					{
+						"title": "<TextStyle.Orange> </>",
+						"text": ""
+					}
+				]
+			}
+		],
+		"links": [
+			{
+				"text": "Discord",
+				"url": "https://discord.com/invite/8ttf8ayPzK"
+			},
+			{
+				"text": "Cadastro",
+				"url": "https://discord.com/channels/1499191241789804647/1550925437855731845"
+			},
+			{
+				"text": "TikTok",
+				"url": "https://www.tiktok.com/@lendabrasilark"
+			},
+			{
+				"text": "Instagram",
+				"url": "https://www.instagram.com/lendabrasilark/"
+			},
+			{
+				"text": "Loja",
+				"url": "https://lendabrasil.com.br/"
+			},
+			{
+				"text": "Regras",
+				"url": "https://discord.com/channels/1499191241789804647/1507240339373822065"
+			}
+		],
+		"version": 2
+	}
+}
